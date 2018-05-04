@@ -7,12 +7,3 @@ https://yalantis.com/blog/how-to-build-an-on-demand-meal-ordering-and-delivery-p
 
 https://developer.foursquare.com/docs/api/getting-started
 
-
-
-Calvin:
-
-Jason:
-
-Yesol:
-
-Shaoyu: 
