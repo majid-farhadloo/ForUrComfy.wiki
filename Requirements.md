@@ -6,8 +6,8 @@ The User will be met with a screen displaying the choices of: "Register" or "Log
 1.User Functional Requirement - Ability to register and login. 
 The user should be able to login anytime once they acquire a registered account.
 
-2.User Functional Requirement - Ability to choose to decide when to pick up order and claim orders.
-Once a user decided that they want to pick up orders and turn on the toggle bar, they should receive a list live orders from our server that can be picked up.
+2.User Functional Requirement - Ability to choose to decide when to become a Deliverer and claim orders.
+Once a user has decided that they want to pick up orders; they will turn on the toggle bar and they will receive a list of live orders from our server that can be picked up.
 
 3.User Function Requirement - Pick from a list of available restaurants and view menu.
 Once the user has logged in, they will be presented with a list of restaurants. Once one of these restaurants is clicked, the next window will show all available items on the menu
